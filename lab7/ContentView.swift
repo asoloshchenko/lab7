@@ -1,17 +1,28 @@
 import SwiftUI
-import Playgrounds
 
 struct ContentView: View {
     var body: some View {
-        Text("Hello, world!")
-            .padding()
+        TabView {
+            TimelineView()
+                .tabItem {
+                    Label("Лента", systemImage: "list.bullet")
+                }
+
+            CalendarView()
+                .tabItem {
+                    Label("Календарь", systemImage: "calendar")
+                }
+
+            HistoryView()
+                .tabItem {
+                    Label("История", systemImage: "clock.arrow.circlepath")
+                }
+
+            ProfileView()
+                .tabItem {
+                    Label("Профиль", systemImage: "person.crop.circle")
+                }
+        }
+        .tint(.indigo)
     }
-}
-
-#Preview {
-    ContentView()
-}
-
-#Playground {
-    _ = 1 + 2
 }

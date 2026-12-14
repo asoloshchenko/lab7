@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="27000" systemVersion="27A266a" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="ActivityItem" representedClassName="ActivityItem" syncable="YES">
+        <attribute name="createdAt" optional="NO" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="date" optional="NO" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="details" optional="NO" attributeType="String"/>
+        <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="imageName" optional="YES" attributeType="String"/>
+        <attribute name="isAttended" optional="NO" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="kind" optional="NO" attributeType="String"/>
+        <attribute name="place" optional="NO" attributeType="String"/>
+        <attribute name="rating" optional="NO" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="title" optional="NO" attributeType="String"/>
+    </entity>
+    <entity name="StudentProfile" representedClassName="StudentProfile" syncable="YES">
+        <attribute name="course" optional="NO" attributeType="Integer 16" defaultValueString="1" usesScalarValueType="YES"/>
+        <attribute name="faculty" optional="NO" attributeType="String"/>
+        <attribute name="group" optional="NO" attributeType="String"/>
+        <attribute name="name" optional="NO" attributeType="String"/>
+    </entity>
+    <elements>
+        <element name="ActivityItem" positionX="-63" positionY="-18" width="128" height="194"/>
+        <element name="StudentProfile" positionX="-63" positionY="198" width="128" height="89"/>
+    </elements>
+</model>
